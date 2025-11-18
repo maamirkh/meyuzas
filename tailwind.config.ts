@@ -18,6 +18,15 @@ theme: {
           muted: "#9e9e9e",        // muted text / secondary UI elements
         },
       },
+      animation: {
+        blink: 'blink 1.5s infinite',
+      },
+      keyframes: {
+        blink: {
+          '0%, 100%': { opacity: '1' },
+          '50%': { opacity: '0.3' },
+        }
+      }
     },
   },
   plugins: [],

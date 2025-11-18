@@ -7,26 +7,33 @@ const Header = () => {
   return (
     <header className="bg-gray-900 text-white shadow-lg w-full fixed top-0 left-0 z-50">
 
-      {/* Top bar */}
-      <div className="bg-black py-2 border-b">
-        <div className="container mx-auto px-4 flex justify-between items-center text-sm text-white">
-          <span>Email: {email}</span>
 
-          <div className="flex items-center space-x-4">
-            <a href="#" className="hover:text-red-400">Facebook</a>
-            <a href="#" className="hover:text-red-400">Twitter</a>
-            <a href="#" className="hover:text-red-400">Instagram</a>
-          </div>
-        </div>
-      </div>
+
+
+
 
       {/* Main header */}
       <div className="container mx-auto h-30">
-        <div className="grid grid-cols-3 items-center">
+        <div className="flex items-center justify-between py-4">
 
-          {/* Left: Search */}
-          <div className="flex justify-start">
-            <div className="relative w-full max-w-sm">
+          {/* Left: Logo */}
+          <div className="flex-shrink-0">
+            <Link href="/">
+              <Image src="/logo1.png" alt="Logo" width={110} height={70} />
+            </Link>
+          </div>
+
+          {/* Center: Nav Links */}
+          <nav className="flex-grow flex justify-center space-x-8">
+            <Link href="/" className="text-gray-300 hover:text-red-500">Home</Link>
+            <Link href="/products" className="text-gray-300 hover:text-red-500">Products</Link>
+            <Link href="/sale" className="text-red-500 font-bold animate-blink hover:text-red-500">Sale</Link>
+            <Link href="/contact" className="text-gray-300 hover:text-red-500">Contact</Link>
+          </nav>
+
+          {/* Right: Search and Icons */}
+          <div className="flex items-center space-x-4">
+            <div className="relative w-full max-w-xs">
               <input
                 type="text"
                 placeholder="Search products..."
@@ -36,20 +43,9 @@ const Header = () => {
                 Search
               </button>
             </div>
-          </div>
-
-          {/* Center: Logo */}
-          <div className="pt-2 flex justify-center">
-            <Link href="/">
-              <Image src="/logo1.png" alt="Logo" width={110} height={70} />
-            </Link>
-          </div>
-
-          {/* Right: Icons */}
-          <div className="flex justify-end space-x-4">
             <Link href="/cart" className="text-gray-300 hover:text-red-400">
               <svg xmlns="http://www.w3.org/2000/svg" className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z" />
               </svg>
             </Link>
 
@@ -62,18 +58,6 @@ const Header = () => {
 
         </div>
       </div>
-
-      {/* Nav Links */}
-      <nav className="bg-gray-800 border-t border-gray-700">
-        <div className="container mx-auto px-4">
-          <div className="flex justify-center space-x-8 py-2">
-            <Link href="/" className="text-gray-300 hover:text-red-500">Home</Link>
-            <Link href="/products" className="text-gray-300 hover:text-red-500">Products</Link>
-            <Link href="/about" className="text-gray-300 hover:text-red-500">About</Link>
-            <Link href="/contact" className="text-gray-300 hover:text-red-500">Contact</Link>
-          </div>
-        </div>
-      </nav>
 
     </header>
   );

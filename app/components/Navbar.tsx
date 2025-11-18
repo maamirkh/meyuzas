@@ -12,7 +12,7 @@ const Navbar = () => {
         <div className="hidden md:flex space-x-6 text-sm font-medium text-white">
           <Link href="/" className="hover:text-red-400">Home</Link>
           <Link href="/products" className="hover:text-red-400">Products</Link>
-          <Link href="/about" className="hover:text-red-400">About</Link>
+          <Link href="/about" className="hover:text-red-400">Sell</Link>
           <Link href="/contact" className="hover:text-red-400">Contact</Link>
         </div>
 
@@ -20,7 +20,7 @@ const Navbar = () => {
         <div className="flex-1 flex justify-center">
           <Link href="/">
             <Image
-              src="/logo.png"
+              src="/logo1.pnggggg"
               alt="Logo"
               width={160}
               height={60}
