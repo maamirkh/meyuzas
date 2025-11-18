@@ -1,0 +1,25 @@
+## Error Type
+Build Error
+
+## Error Message
+Parsing ecmascript source code failed
+
+## Build Output
+./app/components/Header.tsx:60:3
+Parsing ecmascript source code failed
+  58 | export default Header;
+  59 |
+> 60 |   );
+     |   ^
+  61 | };
+  62 |
+  63 | export default Header;
+
+Expression expected
+
+Import trace:
+  Server Component:
+    ./app/components/Header.tsx
+    ./app/layout.tsx
+
+Next.js version: 16.0.3 (Turbopack)

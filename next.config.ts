@@ -1,7 +1,19 @@
-import type { NextConfig } from "next";
+/** @type {import('next').NextConfig} */
+const nextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "placehold.co",
+      },
+    ],
 
-const nextConfig: NextConfig = {
-  /* config options here */
+    // Allow SVG images
+    dangerouslyAllowSVG: true,
+
+    // Fix quality warning
+    qualities: [75, 100],
+  },
 };
 
-export default nextConfig;
+module.exports = nextConfig;
